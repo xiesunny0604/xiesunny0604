@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I’m xiesunny0604 👋
 
-<!--
-**xiesunny0604/xiesunny0604** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我关注 AI 工具、内容创作与数字产品，也会把想法整理成可持续迭代的项目。
 
-Here are some ideas to get you started:
+## 个人项目
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [岛上有个家 · 90天运营工作台](https://github.com/xiesunny0604/island-home-creator-workbench)
+
+面向家居内容创作者的运营工作台，涵盖 90 天行动计划、流量研究、选题管理、家居预算、内容复盘与商业化记录。项目以 ChatGPT Site 发布，并保留源码快照，方便持续维护和迭代。
+
+## 我在探索
+
+- 用 AI 与轻量工具改善内容策划和个人工作流
+- 把想法落成可以实际使用的小产品
+- 记录项目从构思、验证到迭代的过程
+
+欢迎通过 GitHub Issues 交流项目想法、问题与建议。
+
+---
+
+> 持续学习，持续构建。
